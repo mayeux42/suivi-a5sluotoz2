@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T22:47:23+00:00",
- "jour": "2026-11-29",
+ "generated_at": "2026-11-30T00:32:30+00:00",
+ "jour": "2026-11-30",
  "agents": [
   {
    "id": "prospection",
@@ -16,8 +16,8 @@
     "relances": 0,
     "reponses": 0,
     "rebonds": 0,
-    "sites_2_5": 2,
-    "requetes": 200
+    "sites_2_5": 0,
+    "requetes": 0
    },
    "total": {
     "contactes": 865,
@@ -29,14 +29,14 @@
      "libelle": "plombiers",
      "emails": 0,
      "nouveaux": 0,
-     "sites_2_5": 1,
+     "sites_2_5": 0,
      "contactes": 641
     },
     "restaurant": {
      "libelle": "restos",
      "emails": 0,
      "nouveaux": 0,
-     "sites_2_5": 1,
+     "sites_2_5": 0,
      "contactes": 224
     }
    }
