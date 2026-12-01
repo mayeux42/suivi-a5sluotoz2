@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:45:11+00:00",
+ "generated_at": "2026-12-01T05:37:36+00:00",
  "jour": "2026-12-01",
  "agents": [
   {
@@ -16,8 +16,8 @@
     "relances": 75,
     "reponses": 1,
     "rebonds": 1,
-    "sites_2_5": 0,
-    "requetes": 0
+    "sites_2_5": 3,
+    "requetes": 170
    },
    "total": {
     "contactes": 915,
@@ -29,14 +29,14 @@
      "libelle": "plombiers",
      "emails": 45,
      "nouveaux": 11,
-     "sites_2_5": 0,
+     "sites_2_5": 1,
      "contactes": 663
     },
     "restaurant": {
      "libelle": "restos",
      "emails": 55,
      "nouveaux": 14,
-     "sites_2_5": 0,
+     "sites_2_5": 2,
      "contactes": 252
     }
    }
