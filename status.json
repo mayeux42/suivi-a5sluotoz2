@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T16:02:09+00:00",
- "jour": "2026-12-01",
+ "generated_at": "2026-12-02T03:40:54+00:00",
+ "jour": "2026-12-02",
  "agents": [
   {
    "id": "prospection",
@@ -9,35 +9,35 @@
    "mission": "Trouve des plombiers et des restaurants au site daté et leur propose une maquette.",
    "etat": "ok",
    "alertes": [],
-   "derniere_activite": "2026-12-01 01:42",
+   "derniere_activite": "2026-12-02 04:38",
    "aujourdhui": {
     "emails": 100,
     "nouveaux": 25,
     "relances": 75,
     "reponses": 1,
-    "rebonds": 1,
-    "sites_2_5": 3,
-    "requetes": 184
+    "rebonds": 0,
+    "sites_2_5": 0,
+    "requetes": 1
    },
    "total": {
-    "contactes": 915,
-    "emails": 2255,
-    "reponses": 24
+    "contactes": 940,
+    "emails": 2355,
+    "reponses": 25
    },
    "par_metier": {
     "plombier": {
      "libelle": "plombiers",
-     "emails": 45,
+     "emails": 46,
      "nouveaux": 11,
-     "sites_2_5": 1,
-     "contactes": 663
+     "sites_2_5": 0,
+     "contactes": 674
     },
     "restaurant": {
      "libelle": "restos",
-     "emails": 55,
+     "emails": 54,
      "nouveaux": 14,
-     "sites_2_5": 2,
-     "contactes": 252
+     "sites_2_5": 0,
+     "contactes": 266
     }
    }
   },
@@ -49,17 +49,17 @@
    "etat": "ok",
    "alertes": [],
    "aujourdhui": {
-    "maquettes": 24,
-    "cout_usd": 2.43,
-    "envoyees": 24,
-    "pretes": 62,
-    "ouvertes": 3
+    "maquettes": 4,
+    "cout_usd": 0.67,
+    "envoyees": 25,
+    "pretes": 41,
+    "ouvertes": 0
    },
    "total": {
-    "maquettes": 645,
+    "maquettes": 649,
     "ouvertes": 88,
-    "envoyees": 582,
-    "cout_usd": 107.05
+    "envoyees": 607,
+    "cout_usd": 107.72
    }
   }
  ]
