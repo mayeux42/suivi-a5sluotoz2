@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T08:25:40+00:00",
+ "generated_at": "2026-12-03T16:02:02+00:00",
  "jour": "2026-12-03",
  "agents": [
   {
@@ -53,11 +53,11 @@
     "cout_usd": 1.0,
     "envoyees": 25,
     "pretes": 41,
-    "ouvertes": 0
+    "ouvertes": 5
    },
    "total": {
     "maquettes": 674,
-    "ouvertes": 91,
+    "ouvertes": 96,
     "envoyees": 632,
     "cout_usd": 110.21
    }
