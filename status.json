@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:08:21+00:00",
+ "generated_at": "2026-12-08T05:17:22+00:00",
  "jour": "2026-12-08",
  "agents": [
   {
@@ -16,8 +16,8 @@
     "relances": 75,
     "reponses": 0,
     "rebonds": 1,
-    "sites_2_5": 2,
-    "requetes": 170
+    "sites_2_5": 3,
+    "requetes": 183
    },
    "total": {
     "contactes": 1080,
@@ -29,7 +29,7 @@
      "libelle": "plombiers",
      "emails": 46,
      "nouveaux": 11,
-     "sites_2_5": 0,
+     "sites_2_5": 1,
      "contactes": 738
     },
     "restaurant": {
@@ -49,17 +49,17 @@
    "etat": "ok",
    "alertes": [],
    "aujourdhui": {
-    "maquettes": 16,
-    "cout_usd": 2.41,
+    "maquettes": 41,
+    "cout_usd": 4.82,
     "envoyees": 25,
-    "pretes": 39,
+    "pretes": 64,
     "ouvertes": 0
    },
    "total": {
-    "maquettes": 785,
+    "maquettes": 810,
     "ouvertes": 111,
     "envoyees": 745,
-    "cout_usd": 122.87
+    "cout_usd": 125.27
    }
   }
  ]
