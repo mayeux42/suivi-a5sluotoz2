@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T16:02:03+00:00",
- "jour": "2026-12-11",
+ "generated_at": "2026-12-11T23:40:24+00:00",
+ "jour": "2026-12-12",
  "agents": [
   {
    "id": "prospection",
@@ -11,13 +11,13 @@
    "alertes": [],
    "derniere_activite": "2026-12-11 02:31",
    "aujourdhui": {
-    "emails": 100,
-    "nouveaux": 25,
-    "relances": 75,
+    "emails": 0,
+    "nouveaux": 0,
+    "relances": 0,
     "reponses": 0,
     "rebonds": 0,
     "sites_2_5": 0,
-    "requetes": 43
+    "requetes": 0
    },
    "total": {
     "contactes": 1155,
@@ -27,15 +27,15 @@
    "par_metier": {
     "plombier": {
      "libelle": "plombiers",
-     "emails": 49,
-     "nouveaux": 11,
+     "emails": 0,
+     "nouveaux": 0,
      "sites_2_5": 0,
      "contactes": 771
     },
     "restaurant": {
      "libelle": "restos",
-     "emails": 51,
-     "nouveaux": 14,
+     "emails": 0,
+     "nouveaux": 0,
      "sites_2_5": 0,
      "contactes": 384
     }
@@ -49,11 +49,11 @@
    "etat": "ok",
    "alertes": [],
    "aujourdhui": {
-    "maquettes": 23,
-    "cout_usd": 2.13,
-    "envoyees": 25,
+    "maquettes": 0,
+    "cout_usd": 0.0,
+    "envoyees": 0,
     "pretes": 63,
-    "ouvertes": 3
+    "ouvertes": 0
    },
    "total": {
     "maquettes": 884,
