@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T16:01:47+00:00",
- "jour": "2026-12-13",
+ "generated_at": "2026-12-14T05:31:18+00:00",
+ "jour": "2026-12-14",
  "agents": [
   {
    "id": "prospection",
@@ -16,8 +16,8 @@
     "relances": 0,
     "reponses": 0,
     "rebonds": 0,
-    "sites_2_5": 3,
-    "requetes": 30
+    "sites_2_5": 2,
+    "requetes": 31
    },
    "total": {
     "contactes": 1155,
@@ -36,7 +36,7 @@
      "libelle": "restos",
      "emails": 0,
      "nouveaux": 0,
-     "sites_2_5": 3,
+     "sites_2_5": 2,
      "contactes": 384
     }
    }
@@ -49,17 +49,17 @@
    "etat": "ok",
    "alertes": [],
    "aujourdhui": {
-    "maquettes": 0,
-    "cout_usd": 0.0,
+    "maquettes": 8,
+    "cout_usd": 1.53,
     "envoyees": 0,
-    "pretes": 63,
-    "ouvertes": 1
+    "pretes": 71,
+    "ouvertes": 0
    },
    "total": {
-    "maquettes": 884,
+    "maquettes": 892,
     "ouvertes": 124,
     "envoyees": 820,
-    "cout_usd": 135.2
+    "cout_usd": 136.74
    }
   }
  ]
