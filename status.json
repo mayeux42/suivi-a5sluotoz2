@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T06:37:58+00:00",
+ "generated_at": "2026-12-14T08:04:44+00:00",
  "jour": "2026-12-14",
  "agents": [
   {
@@ -9,11 +9,11 @@
    "mission": "Trouve des plombiers et des restaurants au site daté et leur propose une maquette.",
    "etat": "ok",
    "alertes": [],
-   "derniere_activite": "2026-12-11 02:31",
+   "derniere_activite": "2026-12-14 09:03",
    "aujourdhui": {
-    "emails": 0,
+    "emails": 1,
     "nouveaux": 0,
-    "relances": 0,
+    "relances": 1,
     "reponses": 0,
     "rebonds": 0,
     "sites_2_5": 2,
@@ -21,13 +21,13 @@
    },
    "total": {
     "contactes": 1155,
-    "emails": 3055,
+    "emails": 3056,
     "reponses": 29
    },
    "par_metier": {
     "plombier": {
      "libelle": "plombiers",
-     "emails": 0,
+     "emails": 1,
      "nouveaux": 0,
      "sites_2_5": 0,
      "contactes": 771
