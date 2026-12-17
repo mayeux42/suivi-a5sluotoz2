@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:52:21+00:00",
+ "generated_at": "2026-12-17T16:02:03+00:00",
  "jour": "2026-12-17",
  "agents": [
   {
@@ -16,8 +16,8 @@
     "relances": 34,
     "reponses": 3,
     "rebonds": 0,
-    "sites_2_5": 3,
-    "requetes": 31
+    "sites_2_5": 4,
+    "requetes": 61
    },
    "total": {
     "contactes": 1296,
@@ -36,7 +36,7 @@
      "libelle": "restos",
      "emails": 53,
      "nouveaux": 35,
-     "sites_2_5": 3,
+     "sites_2_5": 4,
      "contactes": 461
     }
    }
@@ -53,11 +53,11 @@
     "cout_usd": 1.25,
     "envoyees": 65,
     "pretes": 42,
-    "ouvertes": 0
+    "ouvertes": 6
    },
    "total": {
     "maquettes": 1001,
-    "ouvertes": 135,
+    "ouvertes": 141,
     "envoyees": 958,
     "cout_usd": 149.61
    }
