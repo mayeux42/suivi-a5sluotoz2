@@ -1,25 +1,23 @@
 {
- "generated_at": "2026-12-25T21:25:57+00:00",
- "jour": "2026-12-25",
+ "generated_at": "2026-12-25T23:05:16+00:00",
+ "jour": "2026-12-26",
  "agents": [
   {
    "id": "prospection",
    "nom": "Prospecteur",
    "role": "Agent de prospection",
    "mission": "Trouve des plombiers et des restaurants au site daté et leur propose une maquette.",
-   "etat": "alerte",
-   "alertes": [
-    "Aucun email envoyé aujourd'hui"
-   ],
+   "etat": "ok",
+   "alertes": [],
    "derniere_activite": "2026-12-24 09:50",
    "aujourdhui": {
     "emails": 0,
     "nouveaux": 0,
     "relances": 0,
-    "reponses": 1,
-    "rebonds": 1,
-    "sites_2_5": 1,
-    "requetes": 60
+    "reponses": 0,
+    "rebonds": 0,
+    "sites_2_5": 0,
+    "requetes": 0
    },
    "total": {
     "contactes": 1471,
@@ -38,7 +36,7 @@
      "libelle": "restos",
      "emails": 0,
      "nouveaux": 0,
-     "sites_2_5": 1,
+     "sites_2_5": 0,
      "contactes": 558
     }
    }
