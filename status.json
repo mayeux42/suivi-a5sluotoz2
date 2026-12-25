@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:07:38+00:00",
+ "generated_at": "2026-12-25T08:02:24+00:00",
  "jour": "2026-12-25",
  "agents": [
   {
@@ -14,15 +14,15 @@
     "emails": 0,
     "nouveaux": 0,
     "relances": 0,
-    "reponses": 0,
-    "rebonds": 0,
+    "reponses": 1,
+    "rebonds": 1,
     "sites_2_5": 0,
-    "requetes": 0
+    "requetes": 30
    },
    "total": {
     "contactes": 1471,
     "emails": 3954,
-    "reponses": 35
+    "reponses": 36
    },
    "par_metier": {
     "plombier": {
