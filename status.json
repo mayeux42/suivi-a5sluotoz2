@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:05:16+00:00",
+ "generated_at": "2026-12-26T16:02:18+00:00",
  "jour": "2026-12-26",
  "agents": [
   {
@@ -16,8 +16,8 @@
     "relances": 0,
     "reponses": 0,
     "rebonds": 0,
-    "sites_2_5": 0,
-    "requetes": 0
+    "sites_2_5": 1,
+    "requetes": 60
    },
    "total": {
     "contactes": 1471,
@@ -36,7 +36,7 @@
      "libelle": "restos",
      "emails": 0,
      "nouveaux": 0,
-     "sites_2_5": 0,
+     "sites_2_5": 1,
      "contactes": 558
     }
    }
