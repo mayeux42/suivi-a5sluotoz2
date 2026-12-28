@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T22:31:11+00:00",
- "jour": "2026-12-27",
+ "generated_at": "2026-12-28T08:04:21+00:00",
+ "jour": "2026-12-28",
  "agents": [
   {
    "id": "prospection",
@@ -16,8 +16,8 @@
     "relances": 0,
     "reponses": 0,
     "rebonds": 0,
-    "sites_2_5": 6,
-    "requetes": 60
+    "sites_2_5": 0,
+    "requetes": 30
    },
    "total": {
     "contactes": 1471,
@@ -36,7 +36,7 @@
      "libelle": "restos",
      "emails": 0,
      "nouveaux": 0,
-     "sites_2_5": 6,
+     "sites_2_5": 0,
      "contactes": 558
     }
    }
@@ -53,7 +53,7 @@
     "cout_usd": 0.0,
     "envoyees": 0,
     "pretes": 41,
-    "ouvertes": 1
+    "ouvertes": 0
    },
    "total": {
     "maquettes": 1171,
